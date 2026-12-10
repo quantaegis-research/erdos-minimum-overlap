@@ -1,0 +1,10 @@
+file: construction.json
+format: fields N, D, H only; N = 6848, D = 1099511627776, 6848 integer heights: OK
+bounds: 0 <= H[i] <= D for all 6848 cells: OK
+mass: 2*sum(H) = N*D = 7529455627010048, so the integral of f is exactly 1: OK
+shifts: S(k) computed exactly for all 13695 shifts -6848 < k < 6848
+max S(k) = 1576496289984223177668478480
+maximising shift: k = -788 (x = 2k/N = -197/856); in the convention T(k) = sum_i H[i]*(D - H[i-k]) this is k = +788
+B = 2*max S(k)/(N*D^2) = 98531018124013948604279905/258710125397530643387121664 (lowest terms)
+B rounded up to 21 decimal places: 0.380854896856520232519
+VERIFIED: C_1b <= 98531018124013948604279905/258710125397530643387121664 <= 0.380854896856520232519
